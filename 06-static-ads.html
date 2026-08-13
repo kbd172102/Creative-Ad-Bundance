@@ -6784,4 +6784,33 @@ kbd {
   else init();
 })();
 </script>
+<script>
+(function(){
+  var routes = {
+    'Home': '01-home.html',
+    'My work': '02-my-work.html',
+    'Ad concepts': '03-ad-concepts.html',
+    'Static ads': '06-static-ads.html',
+    'My brand': '05-my-brand.html'
+  };
+  document.querySelectorAll('.cl-nav-item').forEach(function(item){
+    var label = item.querySelector('.cl-nav-label');
+    var dest = label && routes[label.textContent.trim()];
+    if (dest) {
+      item.style.cursor = 'pointer';
+      item.addEventListener('click', function(){ window.location.href = dest; });
+    }
+  });
+  var brand = document.querySelector('.cl-brand');
+  if (brand) {
+    brand.style.cursor = 'pointer';
+    brand.addEventListener('click', function(){ window.location.href = 'index.html'; });
+  }
+  var deckOpen = document.querySelector('.cl-batch');
+  if (deckOpen) {
+    deckOpen.style.cursor = 'pointer';
+    deckOpen.addEventListener('click', function(){ window.location.href = '04-concept-deck.html'; });
+  }
+})();
+</script>
 </body></html>
