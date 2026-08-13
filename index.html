@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AdBundance OS — client view, design review</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#15151b; --dim:rgba(21,21,27,.66); --line:rgba(16,16,24,.1); --accent:#6b47ff; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#f4f4f7; color:var(--ink); font-family:Poppins, system-ui, sans-serif; padding:56px 32px 80px; }
+  .wrap { max-width:940px; margin:0 auto; }
+  h1 { font-size:34px; font-weight:700; letter-spacing:-.025em; margin-bottom:8px; }
+  .lede { font-size:16px; color:var(--dim); margin-bottom:8px; }
+  .note { font-size:13.5px; color:var(--dim); background:#fff; border:1px solid var(--line);
+          border-left:3px solid var(--accent); border-radius:10px; padding:14px 18px; margin:26px 0 30px; }
+  h2 { font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:rgba(21,21,27,.45);
+       margin:34px 0 12px; font-weight:600; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:14px; }
+  a.card { display:block; padding:20px 22px; background:#fff; border:1px solid var(--line);
+           border-radius:14px; text-decoration:none; color:inherit; transition:all .14s ease; }
+  a.card:hover { border-color:var(--accent); transform:translateY(-2px); box-shadow:0 10px 26px rgba(16,16,24,.09); }
+  a.card b { display:block; font-size:16px; font-weight:600; margin-bottom:4px; }
+  a.card span { font-size:13.5px; color:var(--dim); }
+  .go { display:inline-block; margin-top:12px; font-size:13px; font-weight:600; color:var(--accent); }
+  footer { margin-top:44px; font-size:12.5px; color:rgba(21,21,27,.45); line-height:1.7; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>AdBundance OS &mdash; the client view</h1>
+  <p class="lede">What a client sees when they sign in. Frozen from the running app on 6 August 2026.</p>
+
+  <div class="note">
+    These are static snapshots, so nothing is clickable inside them. Every page is one
+    self&#8209;contained file: real markup, real styling, real data. Open any of them straight from
+    this folder, no server or login needed.
+  </div>
+
+  <h2>ThreadBeast</h2>
+  <div class="grid">
+    <a class="card" href="01-home.html">
+      <b>Home</b><span>The front door. Ask for work by typing or talking, and track what is already moving.</span>
+      <span class="go">Open &rarr;</span>
+    </a>
+    <a class="card" href="02-my-work.html">
+      <b>My work</b><span>Everything requested, split into what has landed and what is on the way.</span>
+      <span class="go">Open &rarr;</span>
+    </a>
+    <a class="card" href="03-ad-concepts.html">
+      <b>Ad concepts</b><span>Concept batches. Batch 51 holds 14 concepts.</span>
+      <span class="go">Open &rarr;</span>
+    </a>
+    <a class="card" href="04-concept-deck.html">
+      <b>Concept deck</b><span>The deck itself, one concept per slide, exactly as the studio sees it.</span>
+      <span class="go">Open &rarr;</span>
+    </a>
+    <a class="card" href="05-my-brand.html">
+      <b>My brand</b><span>Logos, product shots, talent and guidelines, plus the site we read the brand from.</span>
+      <span class="go">Open &rarr;</span>
+    </a>
+  </div>
+
+  <h2>ARMRA</h2>
+  <div class="grid">
+    <a class="card" href="06-static-ads.html">
+      <b>Static ads</b><span>80 real ads grouped by the day they were delivered.</span>
+      <span class="go">Open &rarr;</span>
+    </a>
+  </div>
+
+  <footer>
+    Two of the 80 ad images could not be downloaded and show as blanks; their source links have expired.<br>
+    Videos and Competitor research are in the navigation but have no delivered work yet, so they are not included here.
+  </footer>
+</div>
+</body>
+</html>
